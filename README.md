@@ -32,7 +32,7 @@ To deploy this on [Streamlit Cloud](https://streamlit.io/cloud):
 1. Push this repo to GitHub.
 2. Sign into Streamlit Cloud and create a new app.
 3. Choose `src/app.py` as the entry point.
-4. (Optional) Add API keys to `.streamlit/secrets.toml`.
+4. (Optional) Copy `.streamlit/secrets.toml.example` to `.streamlit/secrets.toml` and add API keys there. That file is git-ignored; never commit it.
 
 ```toml
 [api]
@@ -55,7 +55,7 @@ ml_portfolio_tool/
 │   ├── optimizer.py
 │   └── app.py
 ├── .streamlit/
-│   ├── secrets.toml
+│   ├── secrets.toml.example
 │   └── config.toml
 ├── requirements.txt
 └── README.md

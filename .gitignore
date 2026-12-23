@@ -4,3 +4,6 @@ __pycache__/
 .env
 .vscode/
 .DS_Store
+
+# Streamlit secrets: real keys stay local; the template is secrets.toml.example
+.streamlit/secrets.toml
